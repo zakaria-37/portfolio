@@ -19,12 +19,12 @@
     <article class="card reveal ${p.featured ? "featured" : ""}" data-cat="${p.category}" data-id="${p.id}" tabindex="0">
       <div class="card-media ${p.mobile ? "mobile" : ""}">
         ${p.videoMain
-          ? `<video class="card-video" src="${p.video}#t=6" muted loop playsinline preload="metadata"></video><span class="play-hint">▶</span>`
+          ? `<video class="card-video" src="${p.video}#t=6" ${p.image ? `poster="${p.image}"` : ""} muted loop playsinline preload="metadata"></video><span class="play-hint">▶</span>`
           : `<img src="${p.image}" alt="Aperçu ${esc(p.title)}" loading="lazy" />`}
         <div class="card-badges">
           <span class="pill">${catLabel[p.category]}</span>
           ${p.live ? '<span class="pill live">En ligne</span>' : ""}
-          ${p.confidential ? '<span class="pill">🎬 Vidéo · Projet confidentiel</span>' : ""}
+          ${p.confidential ? '<span class="pill">🎬 Vidéo · Projet confidentiel</span>' : p.videoMain ? '<span class="pill">🎬 Vidéo de démo</span>' : ""}
         </div>
       </div>
       <div class="card-body">
