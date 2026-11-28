@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zakaria Benouadah — Ingénieur Télécom · IoT · Full-Stack</title>
+  <meta name="description" content="Portfolio de Zakaria Benouadah, ingénieur en systèmes de télécommunications (Master 2 USTHB) : IoT, systèmes embarqués, réseaux sans fil et développement full-stack. Projets en production." />
+  <meta property="og:title" content="Zakaria Benouadah — Portfolio" />
+  <meta property="og:description" content="Du capteur à l'application : IoT, télécom et plateformes web en production." />
+  <meta property="og:image" content="assets/photo.jpg" />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-signal"><span></span><span></span><span></span><span></span></div>
+    <p class="mono">Connexion au réseau…</p>
+  </div>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <canvas id="bg" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="nav">
+    <a href="#home" class="logo mono">ZB<span class="blink">_</span></a>
+    <nav>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#journey">Parcours</a></li>
+        <li><a href="#contact" class="btn btn-sm">Travaillons ensemble</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow mono reveal">Bonjour, je suis</p>
+        <h1 class="glitch reveal" data-text="Zakaria Benouadah">Zakaria Benouadah</h1>
+        <h2 class="reveal">Je suis <span class="typed"></span><span class="caret">|</span></h2>
+        <p class="lead reveal">
+          Ingénieur en systèmes de télécommunications, 24 ans, basé à Alger. Je transforme vos idées en
+          <strong>systèmes connectés et plateformes web qui tournent réellement en production</strong> — du capteur jusqu'à l'écran.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn">Voir mes projets</a>
+          <a href="#contact" class="btn btn-ghost">Me contacter</a>
+          <a href="assets/CV_Benouadah_Zakaria_FR.pdf" class="btn btn-ghost" download>⬇ CV PDF</a>
+        </div>
+        <div class="socials reveal">
+          <a href="https://github.com/zakaria-37" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a>
+          <a href="https://www.linkedin.com/in/zakaria-benouadah-8b725a2a0/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a>
+          <a href="mailto:zakariabenouadah@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 4h20v16H2z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m2 5 10 8 10-8" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+          <a href="https://wa.me/213792539592" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.7-1.4 1.3-2 1.3-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="orbit">
+          <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+          <span class="sat s1">📡</span><span class="sat s2">🔌</span><span class="sat s3">💻</span><span class="sat s4">🤖</span>
+          <div class="avatar"><img src="assets/photo.jpg" alt="Photo de Zakaria Benouadah" /></div>
+        </div>
+        <div class="badge-float b1 mono">5G · IoT</div>
+        <div class="badge-float b2 mono">● En production</div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Défiler"><span></span></a>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="stat reveal"><b class="count" data-to="9">0</b><span>projets réalisés</span></div>
+      <div class="stat reveal"><b class="count" data-to="6">0</b><span>sites en ligne</span></div>
+      <div class="stat reveal"><b class="count" data-to="3">0</b><span>plateformes : Web · Android · Desktop</span></div>
+      <div class="stat reveal"><b class="count" data-to="5">0</b><span>ans d'études en Télécom</span></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <p class="mono eyebrow">01. À propos</p>
+        <h2>Du capteur jusqu'à l'application</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            Je m'appelle <strong>Zakaria Benouadah</strong>, ingénieur algérien de 24 ans, titulaire d'un
+            <strong>Master 2 en Systèmes de Télécommunications</strong> à l'USTHB. Spécialisé en IoT, systèmes embarqués
+            et réseaux sans fil, je conçois des solutions connectées <em>de bout en bout</em> : électronique, firmware,
+            protocoles de communication, serveur et interface web/mobile.
+          </p>
+          <p>
+            Ce qui me distingue : mes projets ne restent pas dans un tiroir. La plateforme <strong>MARIA BAG</strong> que j'ai
+            construite de A à Z est utilisée <strong>tous les jours</strong> par une vraie entreprise — administration,
+            production, dépôt et deux magasins, sur ordinateur, iPhone et Android.
+          </p>
+          <div class="facts">
+            <div><span class="mono">📍</span> Alger, Algérie</div>
+            <div><span class="mono">🎓</span> Master 2 — USTHB</div>
+            <div><span class="mono">🗣</span> Arabe · Français · Anglais</div>
+            <div><span class="mono">✅</span> Disponible pour missions & emploi</div>
+          </div>
+        </div>
+        <div class="why reveal">
+          <h3>Pourquoi travailler avec moi ?</h3>
+          <ul>
+            <li><b>Un seul interlocuteur</b> pour le matériel, le réseau et le logiciel.</li>
+            <li><b>Des résultats concrets</b> : des projets livrés et utilisés en conditions réelles.</li>
+            <li><b>Rapide et autonome</b> : du besoin métier au système fiable, sans détour.</li>
+            <li><b>Pensé pour vos utilisateurs</b> : simple, rapide, même hors ligne.</li>
+            <li><b>Suivi après livraison</b> : mises à jour et déploiement continu.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <p class="mono eyebrow">02. Projets</p>
+        <h2>Ce que j'ai construit</h2>
+        <p class="muted">Cliquez sur un projet pour voir les détails, la démo et pourquoi je peux faire la même chose pour vous.</p>
+      </div>
+      <div class="filters reveal">
+        <button class="filter active" data-f="all">Tous</button>
+        <button class="filter" data-f="web">Web & Apps</button>
+        <button class="filter" data-f="iot">IoT & IA</button>
+        <button class="filter" data-f="nfc">NFC & QR</button>
+      </div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <p class="mono eyebrow">03. Compétences</p>
+        <h2>Ma boîte à outils</h2>
+      </div>
+      <div class="skills-grid" id="skills-grid"></div>
+      <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="journey" class="section">
+      <div class="section-head reveal">
+        <p class="mono eyebrow">04. Parcours</p>
+        <h2>Formation & expérience</h2>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="contact-card reveal">
+        <p class="mono eyebrow">05. Contact</p>
+        <h2>Vous avez un projet ? <span class="grad">Construisons-le ensemble.</span></h2>
+        <p class="lead">
+          ERP pour votre entreprise, boutique en ligne, application mobile, système IoT, carte NFC…
+          Expliquez-moi votre besoin : je vous réponds rapidement avec une solution claire et un devis.
+        </p>
+        <div class="contact-actions">
+          <a class="btn" href="https://wa.me/213792539592?text=Bonjour%20Zakaria%2C%20j%27ai%20vu%20votre%20portfolio%20et%20j%27ai%20un%20projet%20%3A%20" target="_blank" rel="noopener">💬 WhatsApp</a>
+          <a class="btn btn-ghost" href="mailto:zakariabenouadah@gmail.com?subject=Projet%20depuis%20votre%20portfolio">✉ Email</a>
+          <a class="btn btn-ghost" href="tel:+213792539592">☎ +213 792 53 95 92</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/zakaria-benouadah-8b725a2a0/" target="_blank" rel="noopener">in LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <p>© <span id="year"></span> Zakaria Benouadah · Conçu & codé à Alger · <a href="https://github.com/zakaria-37" target="_blank" rel="noopener">github.com/zakaria-37</a></p>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close aria-label="Fermer">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
