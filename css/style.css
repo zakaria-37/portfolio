@@ -338,3 +338,50 @@ body::before {
 .m-gallery figure:hover { transform: translateY(-3px); border-color: rgba(34,211,238,.5); }
 .m-gallery img { width: 100%; height: 200px; object-fit: contain; display: block; background: #05080f; }
 .m-gallery figcaption { font-size: .82rem; padding: 8px 10px; color: #9fb0c8; }
+
+/* ===================== Icônes vectorielles animées ===================== */
+.ico { width: 1.1em; height: 1.1em; display: inline-block; vertical-align: -0.18em; flex-shrink: 0; }
+.ico path, .ico circle, .ico rect, .ico ellipse, .ico polygon { stroke-dasharray: 80; stroke-dashoffset: 0; }
+@keyframes ico-draw { from { stroke-dashoffset: 80; } to { stroke-dashoffset: 0; } }
+.reveal.in .ico path, .reveal.in .ico circle, .reveal.in .ico rect, .reveal.in .ico ellipse { animation: ico-draw 1.6s var(--ease) both; }
+
+/* Orbite du hero */
+.sat { color: var(--c1); }
+.sat .ico { width: 24px; height: 24px; filter: drop-shadow(0 0 6px rgba(34, 211, 238, .6)); }
+.sat.s2 { color: #a78bfa; } .sat.s2 .ico { filter: drop-shadow(0 0 6px rgba(139, 92, 246, .7)); }
+.sat.s4 { color: var(--c3); } .sat.s4 .ico { filter: drop-shadow(0 0 6px rgba(52, 211, 153, .6)); }
+.sat .ico path, .sat .ico circle, .sat .ico rect { animation: ico-draw 2.4s var(--ease) both, ico-glow 3s ease-in-out infinite 2.4s; }
+@keyframes ico-glow { 50% { opacity: .55; } }
+
+/* Compétences : pastille en dégradé + tracé rejoué au survol */
+.skill-icon {
+  width: 56px; height: 56px; display: grid; place-items: center; border-radius: 16px; color: var(--c1);
+  background: linear-gradient(var(--bg2), var(--bg2)) padding-box, var(--grad) border-box; border: 1.5px solid transparent;
+  box-shadow: 0 10px 30px -12px rgba(34, 211, 238, .55); font-size: 1rem;
+}
+.skill-icon .ico { width: 28px; height: 28px; }
+.skill:hover .skill-icon { transform: translateY(-4px) rotate(-6deg); color: #fff; background: var(--grad) padding-box, var(--grad) border-box; }
+.skill:hover .skill-icon .ico path, .skill:hover .skill-icon .ico circle, .skill:hover .skill-icon .ico rect, .skill:hover .skill-icon .ico ellipse { animation: ico-draw 1s var(--ease) both; }
+
+/* Infos À propos */
+.facts div { display: flex; align-items: center; gap: 10px; }
+.fact-ico { width: 20px; height: 20px; color: var(--c1); padding: 7px; box-sizing: content-box; border-radius: 10px; background: rgba(34, 211, 238, .1); transition: transform .4s var(--ease), background .3s; }
+.facts div:hover .fact-ico { transform: scale(1.12) rotate(-8deg); background: rgba(34, 211, 238, .2); }
+
+/* Boutons, liens, badges */
+.btn .ico, .card-links .ico, .pill .ico { width: 1.05em; height: 1.05em; transition: transform .3s var(--ease); }
+.btn:hover .ico, .card-links a:hover .ico { transform: translateX(-2px) scale(1.15); }
+.pill .ico { vertical-align: -0.2em; margin-right: 3px; }
+.pitch h4 .ico { color: #fbbf24; width: 1.2em; height: 1.2em; animation: ico-glow 2.4s ease-in-out infinite; }
+.private-note .ico { color: var(--c1); }
+.play-hint .ico { width: 26px; height: 26px; margin-left: 4px; }
+.play-hint .ico polygon { stroke-dasharray: none; }
+.nav-toggle .ico, .modal-close .ico { width: 22px; height: 22px; }
+.modal-close { display: grid; place-items: center; transition: transform .3s var(--ease), border-color .3s; }
+.modal-close:hover { transform: rotate(90deg); border-color: var(--c1); }
+
+/* Point "En production" */
+.live-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--c3); margin-right: 4px; box-shadow: 0 0 0 0 rgba(52, 211, 153, .7); animation: live-ping 1.8s infinite; vertical-align: 1px; }
+@keyframes live-ping { 0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, .7); } 100% { box-shadow: 0 0 0 9px rgba(52, 211, 153, 0); } }
+
+@media (prefers-reduced-motion: reduce) { .ico * { animation: none !important; } }

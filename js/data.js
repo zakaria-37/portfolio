@@ -67,10 +67,10 @@ const PROJECTS = [
     live: "https://agrotel37.onrender.com",
     tags: ["ESP32", "ESP32-CAM", "DHT22", "MQTT · HiveMQ", "Flask", "Supabase", "Llama 4 Scout", "Computer Vision"],
     points: [
-      "🤖 Agent 1 — Stakana, conseiller agronome IA : il lit les capteurs en direct (température, humidité, sol) et répond aux questions de l'agriculteur avec des conseils concrets — « pas besoin d'arroser maintenant, le sol a encore assez d'eau ». Il parle français, arabe et anglais et détecte la langue automatiquement.",
-      "🔬 Agent 2 — Diagnostic IA des plantes : une simple photo (smartphone ou galerie) est analysée par un modèle de vision (Llama 4 Scout) qui identifie maladies, carences et propose un traitement adapté au type de culture.",
-      "📷 Agent 3 — Vision ESP32-CAM : surveillance de 4 zones, détection de présence et alertes envoyées par email avec la photo de l'intrusion.",
-      "⚙️ Agent 4 — Automatisation intelligente : ventilateur, électrovanne et pompe se déclenchent seuls selon des seuils (ex. ventilation dès 27 °C, arrosage si le sol est sec), et l'arrosage planifié est ignoré quand le sol est déjà humide.",
+      "Agent 1 — Stakana, conseiller agronome IA : il lit les capteurs en direct (température, humidité, sol) et répond aux questions de l'agriculteur avec des conseils concrets — « pas besoin d'arroser maintenant, le sol a encore assez d'eau ». Il parle français, arabe et anglais et détecte la langue automatiquement.",
+      "Agent 2 — Diagnostic IA des plantes : une simple photo (smartphone ou galerie) est analysée par un modèle de vision (Llama 4 Scout) qui identifie maladies, carences et propose un traitement adapté au type de culture.",
+      "Agent 3 — Vision ESP32-CAM : surveillance de 4 zones, détection de présence et alertes envoyées par email avec la photo de l'intrusion.",
+      "Agent 4 — Automatisation intelligente : ventilateur, électrovanne et pompe se déclenchent seuls selon des seuils (ex. ventilation dès 27 °C, arrosage si le sol est sec), et l'arrosage planifié est ignoré quand le sol est déjà humide.",
       "Télémesure temps réel via MQTT, jauges, plan interactif de la serre, historique des capteurs et planning d'arrosage hebdomadaire.",
       "Sécurité : comptes Admin / Opérateur, clés IA gardées côté serveur, thème jour / nuit, interface FR · AR · EN.",
     ],
@@ -90,7 +90,7 @@ const PROJECTS = [
       "Ambiance en temps réel : température (consigne selon l'âge du lot), humidité, ammoniac NH₃ et CO₂ avec seuils d'alerte et de danger.",
       "Ressources : niveau du réservoir d'eau et du silo de nourriture suivis automatiquement.",
       "Suivi des lots : âge, effectif vivant, mortalité, poids moyen estimé et indice de consommation (FCR).",
-      "🤖 ChickyAI, assistant IA de l'éleveur, et diagnostic photo pour détecter tôt les maladies et anomalies du troupeau.",
+      "ChickyAI, assistant IA de l'éleveur, et diagnostic photo pour détecter tôt les maladies et anomalies du troupeau.",
       "Caméras en direct par zone et contrôle à distance des équipements.",
     ],
     pitch:
@@ -255,12 +255,12 @@ const PROJECTS = [
 ];
 
 const SKILLS = [
-  { icon: "📡", title: "Télécom & Réseaux", items: ["4G / 5G NR", "Ingénierie RF", "Latence · Débit · Jitter", "RSRP / RSRQ", "IEEE 802.11", "3GPP", "Atoll"] },
-  { icon: "〰️", title: "Signal & Com. numériques", items: ["OFDM", "MIMO", "QAM / QPSK", "CDMA", "FFT", "Filtrage", "MATLAB"] },
-  { icon: "🔌", title: "IoT & Embarqué", items: ["ESP32 / ESP8266", "ESP32-CAM", "Firmware C/C++", "MQTT · ESP-NOW · REST", "Conception PCB (EasyEDA)", "Blynk IoT", "Capteurs"] },
-  { icon: "💻", title: "Web & Données", items: ["JavaScript", "Python / Flask", "Node.js", "PostgreSQL", "Supabase", "PWA", "IndexedDB"] },
-  { icon: "🚀", title: "Déploiement & Outils", items: ["Git", "Render CI/CD", "Electron", "Android TWA", "GitHub Copilot", "Replit Agent", "Adobe Express"] },
-  { icon: "🤖", title: "IA appliquée", items: ["Computer Vision", "Diagnostic par photo", "Assistants IA métier", "Agents IA", "IA embarquée"] },
+  { icon: "tower", title: "Télécom & Réseaux", items: ["4G / 5G NR", "Ingénierie RF", "Latence · Débit · Jitter", "RSRP / RSRQ", "IEEE 802.11", "3GPP", "Atoll"] },
+  { icon: "wave", title: "Signal & Com. numériques", items: ["OFDM", "MIMO", "QAM / QPSK", "CDMA", "FFT", "Filtrage", "MATLAB"] },
+  { icon: "cpu", title: "IoT & Embarqué", items: ["ESP32 / ESP8266", "ESP32-CAM", "Firmware C/C++", "MQTT · ESP-NOW · REST", "Conception PCB (EasyEDA)", "Blynk IoT", "Capteurs"] },
+  { icon: "database", title: "Web & Données", items: ["JavaScript", "Python / Flask", "Node.js", "PostgreSQL", "Supabase", "PWA", "IndexedDB"] },
+  { icon: "cloud", title: "Déploiement & Outils", items: ["Git", "Render CI/CD", "Electron", "Android TWA", "GitHub Copilot", "Replit Agent", "Adobe Express"] },
+  { icon: "eye", title: "IA appliquée", items: ["Computer Vision", "Diagnostic par photo", "Assistants IA métier", "Agents IA", "IA embarquée"] },
 ];
 
 const TIMELINE = [

@@ -19,12 +19,12 @@
     <article class="card reveal ${p.featured ? "featured" : ""}" data-cat="${p.category}" data-id="${p.id}" tabindex="0">
       <div class="card-media ${p.mobile ? "mobile" : ""}">
         ${p.videoMain
-          ? `<video class="card-video" src="${p.video}#t=6" ${p.image ? `poster="${p.image}"` : ""} muted loop playsinline preload="metadata"></video><span class="play-hint">▶</span>`
+          ? `<video class="card-video" src="${p.video}#t=6" ${p.image ? `poster="${p.image}"` : ""} muted loop playsinline preload="metadata"></video><span class="play-hint">${ico("play")}</span>`
           : `<img src="${p.image}" alt="Aperçu ${esc(p.title)}" loading="lazy" />`}
         <div class="card-badges">
           <span class="pill">${catLabel[p.category]}</span>
           ${p.live ? '<span class="pill live">En ligne</span>' : ""}
-          ${p.confidential ? '<span class="pill">🎬 Vidéo · Projet confidentiel</span>' : p.videoMain ? '<span class="pill">🎬 Vidéo de démo</span>' : ""}
+          ${p.confidential ? `<span class="pill">${ico("lock")} Vidéo · Projet confidentiel</span>` : p.videoMain ? `<span class="pill">${ico("film")} Vidéo de démo</span>` : ""}
         </div>
       </div>
       <div class="card-body">
@@ -33,7 +33,7 @@
         <p>${esc(p.subtitle)}</p>
         <div class="tags">${p.tags.slice(0, 5).map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
         <div class="card-links">
-          ${p.live ? `<a href="${p.live}" target="_blank" rel="noopener">🌐 Voir le site</a>` : ""}
+          ${p.live ? `<a href="${p.live}" target="_blank" rel="noopener">${ico("globe")} Voir le site</a>` : ""}
         </div>
         <span class="card-more">Détails & pourquoi moi</span>
       </div>
@@ -64,7 +64,7 @@
   /* ---------- Skills / marquee / timeline ---------- */
   $("#skills-grid").innerHTML = SKILLS.map((s) => `
     <div class="skill reveal">
-      <span class="skill-icon">${s.icon}</span>
+      <span class="skill-icon">${ico(s.icon)}</span>
       <h3>${esc(s.title)}</h3>
       <div class="tags">${s.items.map((i) => `<span class="tag">${esc(i)}</span>`).join("")}</div>
     </div>`).join("");
@@ -99,15 +99,15 @@
         <ul>${p.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
         ${p.gallery ? `<div class="m-gallery">${p.gallery.map((g) => `<figure><a href="${g.src}" target="_blank" rel="noopener"><img src="${g.src}" alt="${esc(g.caption)}" loading="lazy" /></a><figcaption>${esc(g.caption)}</figcaption></figure>`).join("")}</div>` : ""}
         <div class="pitch">
-          <h4>💡 Pourquoi travailler avec moi sur ce type de projet ?</h4>
+          <h4>${ico("bulb")} Pourquoi travailler avec moi sur ce type de projet ?</h4>
           <p>${esc(p.pitch)}</p>
         </div>
         <div class="m-actions">
-          <a class="btn" href="${wa}" target="_blank" rel="noopener">💬 Je veux un projet comme ça</a>
-          ${p.live ? `<a class="btn btn-ghost" href="${p.live}" target="_blank" rel="noopener">🌐 Voir le site en ligne</a>` : ""}
+          <a class="btn" href="${wa}" target="_blank" rel="noopener">${ico("chat")} Je veux un projet comme ça</a>
+          ${p.live ? `<a class="btn btn-ghost" href="${p.live}" target="_blank" rel="noopener">${ico("globe")} Voir le site en ligne</a>` : ""}
         </div>
         ${p.confidential
-          ? '<p class="private-note">🔒 Projet client confidentiel : la plateforme et son code source ne sont pas publics. La vidéo ci-dessus présente ses fonctionnalités — démonstration privée sur demande.</p>'
+          ? `<p class="private-note">${ico("lock")} Projet client confidentiel : la plateforme et son code source ne sont pas publics. La vidéo ci-dessus présente ses fonctionnalités — démonstration privée sur demande.</p>`
           : ""}
       </div>`;
     modal.classList.add("open");
