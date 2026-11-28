@@ -83,6 +83,8 @@ const PROJECTS = [
     category: "web",
     date: "2026",
     image: "assets/shots/store.png",
+    video: "assets/video/maria-bag-store.mp4",
+    videoMain: true,
     live: "https://maria-bag-store.onrender.com",
     github: "https://github.com/zakaria-37/maria-bag-store",
     githubPrivate: true,
