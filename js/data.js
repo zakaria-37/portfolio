@@ -60,7 +60,7 @@ const PROJECTS = [
     date: "Mai 2026",
     featured: true,
     image: "assets/shots/agrotel.jpg",
-    video: "assets/video/agrotel-promo.mp4",
+    video: "assets/video/agrotel-demo.mp4",
     videoMain: true,
     live: "https://agrotel37.onrender.com",
     github: "https://github.com/zakaria-37/agroTEL",
