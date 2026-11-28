@@ -144,7 +144,9 @@ const PROJECTS = [
     subtitle: "Site de vente de produits agricoles avec comptes clients et commandes",
     category: "web",
     date: "Juin 2026",
-    image: "assets/shots/agroshop.svg",
+    image: "",
+    video: "assets/video/agroshop.mp4",
+    videoMain: true,
     live: "",
     tags: ["Python / Flask", "SQLAlchemy", "JWT", "HTML / CSS / JS"],
     points: [
