@@ -69,7 +69,8 @@ body::before {
   border-bottom: 1px solid transparent;
 }
 .nav.scrolled { background: rgba(7, 11, 20, .78); backdrop-filter: blur(14px); padding: 12px 6vw; border-color: var(--line); }
-.logo { font-size: 1.4rem; font-weight: 600; color: var(--c1); }
+.logo { font-size: 1.15rem; font-weight: 600; color: var(--c1); letter-spacing: .04em; white-space: nowrap; }
+@media (max-width: 480px) { .logo { font-size: .9rem; } }
 .blink { animation: blink 1s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 .nav-links { display: flex; gap: 28px; list-style: none; align-items: center; }
