@@ -97,6 +97,7 @@
         <p class="m-sub">${esc(p.subtitle)}</p>
         <div class="tags">${p.tags.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
         <ul>${p.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+        ${p.gallery ? `<div class="m-gallery">${p.gallery.map((g) => `<figure><a href="${g.src}" target="_blank" rel="noopener"><img src="${g.src}" alt="${esc(g.caption)}" loading="lazy" /></a><figcaption>${esc(g.caption)}</figcaption></figure>`).join("")}</div>` : ""}
         <div class="pitch">
           <h4>💡 Pourquoi travailler avec moi sur ce type de projet ?</h4>
           <p>${esc(p.pitch)}</p>

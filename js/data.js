@@ -103,6 +103,11 @@ const PROJECTS = [
     category: "iot",
     date: "Août 2026 – Présent",
     image: "assets/shots/rcboat.png",
+    gallery: [
+      { src: "assets/shots/rcboat.png", caption: "Rendu 3D de la carte (EasyEDA)" },
+      { src: "assets/shots/rcboat-routing.png", caption: "Routage du PCB double face" },
+      { src: "assets/shots/rcboat-schema.png", caption: "Schéma électronique : ESP32, DRV8833, HX-MINI-360, servos SG90" },
+    ],
     live: "",
     tags: ["PCB · EasyEDA", "ESP32 (ESP-WROOM-32)", "DRV8833", "Servo SG90", "Wi-Fi / Bluetooth", "C/C++"],
     points: [
@@ -230,7 +235,11 @@ const PROJECTS = [
     subtitle: "Projet de fin d'études (Licence) — USTHB",
     category: "iot",
     date: "Juin 2024",
-    image: "assets/shots/health.svg",
+    image: "assets/shots/health-proto.png",
+    gallery: [
+      { src: "assets/shots/health-proto.png", caption: "Prototype : ESP32, MAX30102 et sonde DS18B20" },
+      { src: "assets/shots/health-blynk.png", caption: "Tableau de bord Blynk : température, humidité, SpO₂, rythme cardiaque" },
+    ],
     live: "",
     tags: ["ESP32", "MAX30102", "DS18B20", "DHT22", "Blynk IoT", "C/C++"],
     points: [
