@@ -3,8 +3,8 @@
    Chaque projet :
      id, title, subtitle, category ("web" | "iot" | "nfc"), date,
      image (capture dans assets/shots), video (optionnel, dans assets/video),
-     live (lien du site en ligne, optionnel), github (lien du dépôt, optionnel),
-     githubPrivate (true si le dépôt est privé), tags, points, pitch (message client)
+     live (lien du site en ligne, optionnel),
+     tags, points, pitch (message client)
    ========================================================================= */
 
 const PROFILE = {
@@ -22,7 +22,6 @@ const PROFILE = {
   email: "zakariabenouadah@gmail.com",
   phone: "+213792539592",
   phoneDisplay: "+213 792 53 95 92",
-  github: "https://github.com/zakaria-37",
   linkedin: "https://www.linkedin.com/in/zakaria-benouadah-8b725a2a0/",
 };
 
@@ -39,7 +38,6 @@ const PROJECTS = [
     videoMain: true,
     confidential: true,
     live: "",
-    github: "",
     tags: ["JavaScript", "Supabase", "PostgreSQL", "IndexedDB", "PWA", "Web Push", "Electron", "Android TWA"],
     points: [
       "Production, stocks, coût de revient, ventes & achats, factures PDF, paie, inventaire, bénéfices.",
@@ -63,7 +61,6 @@ const PROJECTS = [
     video: "assets/video/agrotel-demo.mp4",
     videoMain: true,
     live: "https://agrotel37.onrender.com",
-    github: "https://github.com/zakaria-37/agroTEL",
     tags: ["ESP32", "ESP32-CAM", "MQTT", "Python", "IA générative", "Llama 4 Scout", "Computer Vision", "Automatisation"],
     points: [
       "🤖 Agent 1 — Stakana, conseiller agronome IA : il lit les capteurs en direct (température, humidité, sol) et répond aux questions de l'agriculteur avec des conseils concrets — « pas besoin d'arroser maintenant, le sol a encore assez d'eau ». Il parle français, arabe et anglais et détecte la langue automatiquement.",
@@ -86,8 +83,6 @@ const PROJECTS = [
     video: "assets/video/maria-bag-store.mp4",
     videoMain: true,
     live: "https://maria-bag-store.onrender.com",
-    github: "https://github.com/zakaria-37/maria-bag-store",
-    githubPrivate: true,
     tags: ["Python / Flask", "Tailwind CSS", "JavaScript", "Render"],
     points: [
       "Catalogue produits élégant, adapté mobile.",
@@ -105,7 +100,6 @@ const PROJECTS = [
     date: "Juin 2026",
     image: "assets/shots/agroshop.svg",
     live: "",
-    github: "https://github.com/zakaria-37/agroshop",
     tags: ["Python / Flask", "SQLAlchemy", "JWT", "HTML / CSS / JS"],
     points: [
       "Catalogue par catégories, panier et gestion des commandes.",
@@ -124,7 +118,6 @@ const PROJECTS = [
     image: "assets/shots/deco.png",
     mobile: true,
     live: "https://abdou-deco.onrender.com",
-    github: "https://github.com/zakaria-37/dec-app",
     tags: ["PWA", "Service Worker", "JavaScript", "Mobile-first"],
     points: [
       "Calcul automatique des quantités et du prix d'un chantier.",
@@ -144,7 +137,6 @@ const PROJECTS = [
     video: "assets/video/maria-bag-intro.mp4",
     mobile: true,
     live: "https://nfc-card-qisa.onrender.com",
-    github: "https://github.com/zakaria-37/NFC-card",
     tags: ["NFC", "QR Code", "vCard", "HTML / CSS", "Render"],
     points: [
       "Un simple contact du téléphone ouvre la page du gérant.",
@@ -164,7 +156,6 @@ const PROJECTS = [
     video: "assets/video/maria-bag-intro.mp4",
     mobile: true,
     live: "https://code-qr-hanout.onrender.com",
-    github: "https://github.com/zakaria-37/code-qr-hanout",
     tags: ["NFC", "QR Code", "Print design", "HTML / CSS"],
     points: [
       "Page de liens : usine (Google Maps), Instagram, Facebook, TikTok, Telegram.",
@@ -183,7 +174,6 @@ const PROJECTS = [
     image: "assets/shots/links.png",
     mobile: true,
     live: "https://page-code-qr.onrender.com",
-    github: "https://github.com/zakaria-37/page-code-qr",
     tags: ["QR Code", "HTML / CSS", "Render", "Print"],
     points: [
       "Page pro regroupant boutique, Instagram, Facebook et TikTok.",
@@ -201,7 +191,6 @@ const PROJECTS = [
     date: "Juin 2024",
     image: "assets/shots/health.svg",
     live: "",
-    github: "",
     tags: ["ESP32", "MAX30100", "DS18B20", "DHT22", "Blynk", "C/C++"],
     points: [
       "Mesure du rythme cardiaque, SpO₂, température corporelle et ambiante.",

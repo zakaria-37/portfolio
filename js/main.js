@@ -34,7 +34,6 @@
         <div class="tags">${p.tags.slice(0, 5).map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>
         <div class="card-links">
           ${p.live ? `<a href="${p.live}" target="_blank" rel="noopener">🌐 Voir le site</a>` : ""}
-          ${p.github ? `<a href="${p.github}" target="_blank" rel="noopener">⌥ GitHub${p.githubPrivate ? " (privé)" : ""}</a>` : ""}
         </div>
         <span class="card-more">Détails & pourquoi moi</span>
       </div>
@@ -105,11 +104,10 @@
         <div class="m-actions">
           <a class="btn" href="${wa}" target="_blank" rel="noopener">💬 Je veux un projet comme ça</a>
           ${p.live ? `<a class="btn btn-ghost" href="${p.live}" target="_blank" rel="noopener">🌐 Voir le site en ligne</a>` : ""}
-          ${p.github ? `<a class="btn btn-ghost" href="${p.github}" target="_blank" rel="noopener">⌥ GitHub</a>` : ""}
         </div>
         ${p.confidential
           ? '<p class="private-note">🔒 Projet client confidentiel : la plateforme et son code source ne sont pas publics. La vidéo ci-dessus présente ses fonctionnalités — démonstration privée sur demande.</p>'
-          : p.githubPrivate ? '<p class="private-note">🔒 Le code source de ce projet client est privé — démonstration sur demande.</p>' : ""}
+          : ""}
       </div>`;
     modal.classList.add("open");
     modal.setAttribute("aria-hidden", "false");
